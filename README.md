@@ -5,6 +5,14 @@ A powerful, type-safe **Role-Based UI Access Control (RBAC)** and **Permission-B
 [![pub package](https://img.shields.io/pub/v/guardify.svg)](https://pub.dev/packages/guardify)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Flutter](https://img.shields.io/badge/Flutter-SDK-blue.svg)](https://flutter.dev)
+[![Status: Unmaintained](https://img.shields.io/badge/Status-Unmaintained-red.svg)](#)
+
+> [!WARNING]
+> **Maintenance Discontinued**
+>
+> This project is **no longer actively maintained** and development has been discontinued. No further updates, bug fixes, or new features are planned, and issues or pull requests will not be actively monitored.
+>
+> The codebase remains available under the MIT License—feel free to fork the repository and maintain your own version if you find it useful. Thank you to everyone who used or supported Guardify.
 
 ---
 
